@@ -1,0 +1,33 @@
+.edu-block,
+.edu-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.edu-block {
+  padding: 32px 0;
+  border-top: 1px solid #333333;
+  align-items: baseline;
+}
+.edu-heading {
+  width: 32%;
+  color: #aaaaaa;
+}
+.edu-item {
+  display: grid;
+  gap: 4px;
+  color: #aaaaaa;
+}
+.edu-item strong {
+  font: 550 clamp(24px, 3vw, 42px)/1.16 var(--display);
+  letter-spacing: -0.04em;
+  color: white;
+}
+@media (max-width: 760px) {
+  .edu-block {
+    display: grid;
+  }
+  .edu-heading {
+    width: auto;
+  }
+}

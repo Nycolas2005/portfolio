@@ -1,0 +1,244 @@
+.experience-list {
+  display: grid;
+  gap: 24px;
+}
+
+.experience-editorial {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.62fr) minmax(0, 1.38fr);
+  column-gap: clamp(32px, 7vw, 100px);
+  row-gap: 30px;
+  padding: 36px 0 0;
+}
+
+.experience-meta {
+  position: relative;
+  padding-left: 20px;
+  border-left: 1px solid var(--accent);
+}
+
+.experience-kicker,
+.experience-tech-label,
+.experience-project span {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.experience-meta h3 {
+  margin-top: 14px;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.experience-company-legal {
+  margin-top: 5px;
+  color: var(--text-faint);
+  font-size: 0.9rem;
+}
+
+.experience-area {
+  margin-top: 28px;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.experience-project {
+  display: grid;
+  gap: 2px;
+  margin-top: 26px;
+}
+
+.experience-project strong {
+  font-size: 1.1rem;
+}
+
+.experience-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  color: #c2c2c2;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.experience-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #eeeeee;
+  box-shadow: 0 0 0 3px rgba(183, 255, 138, 0.09);
+}
+
+.experience-content {
+  min-width: 0;
+}
+
+.experience-summary {
+  max-width: 70ch;
+}
+
+.experience-summary p {
+  color: var(--text-dim);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.experience-summary p + p {
+  margin-top: 15px;
+}
+
+.experience-case-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 23px;
+  color: var(--accent-strong);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.experience-case-link:hover {
+  color: var(--text);
+}
+
+.experience-details {
+  margin-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.experience-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 0;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+}
+
+.experience-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.experience-summary-icon {
+  color: var(--accent);
+  font-size: 1.2rem;
+  transition: transform 220ms ease;
+}
+
+.experience-details[open] .experience-summary-icon {
+  transform: rotate(180deg);
+}
+
+.responsibility-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 36px;
+  padding: 8px 0 26px;
+}
+
+.responsibility-area {
+  min-width: 0;
+}
+
+.responsibility-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--accent-strong);
+}
+
+.responsibility-heading h4 {
+  font-size: 0.94rem;
+  font-weight: 750;
+}
+
+.responsibility-area ul {
+  display: grid;
+  gap: 9px;
+  margin-top: 14px;
+}
+
+.responsibility-area li {
+  position: relative;
+  padding-left: 17px;
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.responsibility-area li::before {
+  position: absolute;
+  top: 0.7em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: '';
+}
+
+.experience-divider {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+}
+
+.experience-tech {
+  grid-column: 1 / -1;
+}
+
+.experience-tech-list {
+  margin-top: 16px;
+}
+
+.experience-tech-list .technology-badge {
+  min-height: 41px;
+  padding: 9px 13px;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 780px) {
+  .experience-editorial {
+    grid-template-columns: 1fr;
+    row-gap: 34px;
+  }
+
+  .responsibility-grid {
+    gap: 26px;
+  }
+}
+
+@media (max-width: 560px) {
+  .experience-editorial {
+    padding-top: 26px;
+  }
+
+  .responsibility-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-tech-list .technology-badge {
+    font-size: 0.8rem;
+  }
+}
+.experience-editorial + .experience-editorial {
+  margin-top: 32px;
+  border-top: 1px solid var(--border);
+  padding-top: 56px;
+}
+.experience-meta h3 {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-size: clamp(1.75rem, 3.1vw, 2.8rem);
+}

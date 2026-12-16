@@ -1,0 +1,86 @@
+header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 20;
+  background: #060606f5;
+  border-bottom: 1px solid #ffffff12;
+}
+.bar,
+nav,
+nav a {
+  display: flex;
+  align-items: center;
+}
+.bar {
+  height: 72px;
+  justify-content: space-between;
+}
+.brand {
+  font: 750 32px/1 var(--display);
+  letter-spacing: -0.095em;
+}
+nav {
+  gap: clamp(24px, 3vw, 54px);
+}
+nav a {
+  font-size: 14px;
+  gap: 7px;
+  color: #bdbdbd;
+}
+nav a:last-child {
+  border: 1px solid #525252;
+  padding: 8px 18px;
+  border-radius: 40px;
+  color: white;
+}
+nav a[aria-current='location'],
+nav a:hover {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+.bar button {
+  display: none;
+}
+@media (max-width: 760px) {
+  .bar {
+    height: 60px;
+  }
+  .bar button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+  }
+  nav {
+    display: none;
+  }
+  nav.expanded {
+    display: flex;
+    position: absolute;
+    inset: 100% 0 auto;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 24px 6vw;
+    background: #050505;
+    border-bottom: 1px solid #333333;
+    gap: 0;
+  }
+  nav a {
+    padding: 12px 0;
+    font-size: 20px;
+  }
+  nav a:last-child {
+    border: none;
+    padding: 12px 0;
+  }
+}
+
+nav a:last-child:hover,
+nav a:last-child:focus-visible,
+.mail button:hover,
+.mail button:focus-visible {
+  background: #10002b;
+  border-color: #58466c;
+  border-radius: 40px;
+}

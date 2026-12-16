@@ -1,0 +1,27 @@
+.bio {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 5%;
+}
+.bio h2 {
+  font-size: clamp(28px, 3vw, 48px);
+}
+.bio p:not(.statement) {
+  margin-top: 24px;
+  max-width: 62ch;
+  color: #bcbcbc;
+  font-size: clamp(16px, 1.4vw, 19px);
+}
+.statement {
+  font: 550 clamp(30px, 4vw, 64px)/1.12 var(--display);
+  letter-spacing: -0.055em;
+}
+.statement em {
+  color: #aaaaaa;
+  font-style: normal;
+}
+@media (max-width: 760px) {
+  .bio {
+    display: block;
+  }
+}

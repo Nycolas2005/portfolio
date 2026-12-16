@@ -1,0 +1,55 @@
+.work {
+  border-top: 1px solid #343434;
+}
+.work:last-child {
+  border-bottom: 1px solid #343434;
+}
+.work summary {
+  display: grid;
+  grid-template-columns: 9% 1fr auto auto;
+  gap: 12px;
+  align-items: center;
+  list-style: none;
+  padding: 30px 0;
+}
+.work summary::-webkit-details-marker {
+  display: none;
+}
+.work h3 {
+  font-size: clamp(28px, 5vw, 78px);
+  transition: transform 0.3s;
+}
+.work summary:hover h3 {
+  transform: translateX(6px);
+}
+.work summary svg {
+  transition: transform 0.25s;
+}
+.work[open] summary svg {
+  transform: rotate(45deg);
+}
+.tools,
+.work small {
+  color: #aaaaaa;
+  font: 14px/1.6 var(--font-mono);
+  margin-right: 3vw;
+}
+.work > div {
+  padding: 0 0 40px calc(9% + 12px);
+  max-width: 820px;
+}
+.work p {
+  color: #cccccc;
+  margin-bottom: 16px;
+}
+@media (max-width: 760px) {
+  .tools {
+    display: none;
+  }
+  .work summary {
+    grid-template-columns: 9% 1fr auto;
+  }
+  .work > div {
+    padding-left: 0;
+  }
+}

@@ -1,0 +1,33 @@
+.contact-footer {
+  margin-top: clamp(48px, 7vw, 96px);
+  border-top: 1px solid var(--border);
+}
+.contact-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 24px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.contact-footer-location {
+  text-align: center;
+}
+.contact-footer-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.25s;
+}
+.contact-footer-top:hover {
+  color: var(--text);
+}
+
+@media (max-width: 640px) {
+  .contact-footer-inner {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
