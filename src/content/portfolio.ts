@@ -23,7 +23,7 @@ export const profile = {
 export const links = {
   linkedin: 'https://www.linkedin.com/in/nycolas-davi/',
   github: 'https://github.com/Nycolas2005',
-  email: 'nycolas.davi@souunit.com.br',
+  email: 'nycolasdavigr@gmail.com',
 }
 
 export const caseStudy = {

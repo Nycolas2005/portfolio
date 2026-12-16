@@ -28,8 +28,7 @@ export function Hero() {
             ))}
           </h1>
           <p className="intro">
-            Desenvolvo landing pages, sites institucionais e lojas virtuais. No
-            Banese, trabalho com aplicações bancárias e inteligência artificial.
+            Desenvolvo landing pages, sites institucionais e lojas virtuais, unindo funcionalidade, tecnologia e experiência do usuário. No Banese, atuo com aplicações bancárias e soluções de inteligência artificial, ampliando minha experiência no desenvolvimento de produtos digitais.
           </p>
           <div className="social">
             {[

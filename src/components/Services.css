@@ -12,6 +12,16 @@
 }
 .service-track {
   width: max-content;
+  animation: service-marquee 30s linear infinite;
+  will-change: transform;
+}
+@keyframes service-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.3333%);
+  }
 }
 .service-track ul {
   min-width: 100vw;
@@ -31,6 +41,7 @@
 @media (prefers-reduced-motion: reduce) {
   .service-track {
     width: auto;
+    animation: none;
   }
   .service-track ul {
     flex-wrap: wrap;
